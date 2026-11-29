@@ -1,0 +1,18 @@
+[project]
+name = "web-scala-http4s"
+type = "web"
+stack = "scala"
+template = "http4s"
+ci = "github"
+language = "scala"
+
+[source_host]
+kind = "github"
+repo = "actionplatform-playground/web-scala-http4s"
+
+[release]
+strategy = "semver"
+changelog = "conventional"
+
+[gitflow.protection]
+enforce = true
